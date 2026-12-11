@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated manuscript."
+title: "Pharmacist EHR Audit Log Analysis"
+abstract: >-
+  Analysis code for a retrospective observational study characterising pharmacist
+  digital work patterns in a health-system outpatient pharmacy using Epic electronic
+  health record audit log data.
+type: software
+authors:
+  - family-names: Osei
+    given-names: Johnson
+  - family-names: Kim
+    given-names: Sodam
+  - family-names: Marino
+    given-names: Gianna V.
+  - family-names: Halsey
+    given-names: Jennifer
+  - family-names: Donnelly
+    given-names: Andrew
+  - family-names: Watterson
+    given-names: Taylor L.
+    email: tlwatt@uic.edu
+keywords:
+  - electronic health records
+  - audit logs
+  - pharmacy
+  - pharmacist workload
+  - occupational fatigue
+
+license: MIT
