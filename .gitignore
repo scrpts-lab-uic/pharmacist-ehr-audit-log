@@ -1,0 +1,22 @@
+# R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# Quarto
+/.quarto/
+*_files/
+*_cache/
+/_site/
+*.html
+
+# Real audit log extracts - never commit these
+data/*.csv
+data/raw/
+!data/example/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
